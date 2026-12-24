@@ -36,7 +36,9 @@ Tested, not just claimed ✅
 Code: https://github.com/OCHAGWU-001/ochagwu-sealedlevy
 
 **5/**
-Honest status: contract compiled + tested, demo live, BSC testnet deployment prepared as ONE signing step (my testnet wallet + free faucet tBNB). No address claimed until deployed — nothing faked.
+LIVE on BSC testnet ✅ Contract: 0xb27D4f67D085Dd9633809656A4Ff76A52A5407Fe
+https://testnet.bscscan.com/address/0xb27D4f67D085Dd9633809656A4Ff76A52A5407Fe
+Nothing faked.
 
 Built by Isaac Ochagwu Ijachi 🇳🇬
 @BNBCHAIN @zama
