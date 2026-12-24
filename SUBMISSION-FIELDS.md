@@ -12,7 +12,7 @@ Hackathon: BNB Privacy Hackathon · Deadline: 15 Jan 2027, 23:59 UTC
 | GitHub repo | https://github.com/OCHAGWU-001/ochagwu-sealedlevy |
 | Website / live demo | https://ochagwu-001.github.io/ochagwu-sealedlevy/ |
 | Demo video | https://github.com/OCHAGWU-001/ochagwu-sealedlevy/blob/main/demo.mp4 (also upload the file itself if HackQuest asks for a file/YouTube link) |
-| X thread | Post the final text in `X-POST.md` from @OCHAGWU001 (attach demo.mp4 to post 1), then paste the thread URL here |
+| X thread | https://x.com/OCHAGWU001/status/2136037239377592599 (live Thu 24 Dec 2026, without video attached — X upload failed) |
 | Wallet (public address, only if the form asks) | 0xbfbb669fE893Ba9AcB4F35a292831cA984A74269 |
 | Contract address (BSC testnet, chain 97) | `0xb27D4f67D085Dd9633809656A4Ff76A52A5407Fe` — https://testnet.bscscan.com/address/0xb27D4f67D085Dd9633809656A4Ff76A52A5407Fe — deploy tx https://testnet.bscscan.com/tx/0x5bfc00c587b9949f0c0c892dd0150046b5b6980295d32933558110a12ab99e60 (block 150318080, auditor = deployer) |
 | Tech stack | Solidity 0.8.24, Zama Protocol FHEVM (@fhevm/solidity 0.14.9, ZamaMultiChainConfig), Foundry, vanilla JS/HTML, GitHub Pages, BNB Smart Chain testnet (chain 97) |
@@ -54,8 +54,10 @@ auditor = deployer, verified on-chain 24 Dec 2026. Nothing is faked.
 
 1. ~~Isaac signs the BSC testnet deployment~~ DONE 24 Dec 2026 — contract + tx above,
    README/demo/this file updated. Add contract address to the HackQuest form.
-2. **Post the X thread** from @OCHAGWU001 (text in `X-POST.md`, attach demo.mp4),
-   then paste the thread URL into the HackQuest form.
+2. ~~Post the X thread~~ DONE Thu 24 Dec 2026: https://x.com/OCHAGWU001/status/2136037239377592599 (without video attached — X upload failed). Paste this URL into HackQuest form.
 3. Confirm on HackQuest how many entries per person/team are allowed before
    submitting multiple projects (not stated on public pages).
 4. Submit the HackQuest draft before 15 Jan 2027, 23:59 UTC.
+
+
+Video note Thu 24 Dec 2026: use https://github.com/OCHAGWU-001/ochagwu-sealedlevy/blob/main/demo.mp4 (demo.mp4 in GitHub repo). YouTube upload failed file attach, held.
