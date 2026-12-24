@@ -14,7 +14,7 @@ Hackathon: BNB Privacy Hackathon · Deadline: 15 Jan 2027, 23:59 UTC
 | Demo video | https://github.com/OCHAGWU-001/ochagwu-sealedlevy/blob/main/demo.mp4 (also upload the file itself if HackQuest asks for a file/YouTube link) |
 | X thread | Post the final text in `X-POST.md` from @OCHAGWU001 (attach demo.mp4 to post 1), then paste the thread URL here |
 | Wallet (public address, only if the form asks) | 0xbfbb669fE893Ba9AcB4F35a292831cA984A74269 |
-| Contract address (BSC testnet, chain 97) | ⏳ NOT DEPLOYED YET — see blocker below. Do not invent one. |
+| Contract address (BSC testnet, chain 97) | `0xb27D4f67D085Dd9633809656A4Ff76A52A5407Fe` — https://testnet.bscscan.com/address/0xb27D4f67D085Dd9633809656A4Ff76A52A5407Fe — deploy tx https://testnet.bscscan.com/tx/0x5bfc00c587b9949f0c0c892dd0150046b5b6980295d32933558110a12ab99e60 (block 150318080, auditor = deployer) |
 | Tech stack | Solidity 0.8.24, Zama Protocol FHEVM (@fhevm/solidity 0.14.9, ZamaMultiChainConfig), Foundry, vanilla JS/HTML, GitHub Pages, BNB Smart Chain testnet (chain 97) |
 
 ## Description (paste as-is)
@@ -45,16 +45,15 @@ https://ochagwu-001.github.io/ochagwu-sealedlevy/ (public view with masked amoun
 auditor reveal with demo code AUDIT-DEMO). Code:
 https://github.com/OCHAGWU-001/ochagwu-sealedlevy
 
-Honest status: BSC testnet deployment is prepared as one signing step
-(script/Deploy.s.sol + DEPLOY.md) and still needs Isaac's own testnet wallet signing
-with free faucet tBNB, so no contract address is claimed yet and the web demo is
-labelled demo mode for the on-chain step. Nothing is faked.
+Honest status: LIVE on BSC testnet (chain 97) — contract
+0xb27D4f67D085Dd9633809656A4Ff76A52A5407Fe, deploy tx
+0x5bfc00c587b9949f0c0c892dd0150046b5b6980295d32933558110a12ab99e60, block 150318080,
+auditor = deployer, verified on-chain 24 Dec 2026. Nothing is faked.
 
 ## Exact remaining blockers before submitting
 
-1. **Isaac signs the BSC testnet deployment** (his wallet + free faucet tBNB) —
-   exact commands in `DEPLOY.md`. Then add contract address + explorer link to
-   README, demo banner, this file and the HackQuest form.
+1. ~~Isaac signs the BSC testnet deployment~~ DONE 24 Dec 2026 — contract + tx above,
+   README/demo/this file updated. Add contract address to the HackQuest form.
 2. **Post the X thread** from @OCHAGWU001 (text in `X-POST.md`, attach demo.mp4),
    then paste the thread URL into the HackQuest form.
 3. Confirm on HackQuest how many entries per person/team are allowed before

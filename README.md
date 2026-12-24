@@ -40,7 +40,7 @@ confidential cUSDT) is a separate step.
 | Web demo (public vs auditor view, masked amounts, receipt chain) | ✅ Live, labelled demo mode for the on-chain step |
 | JS tests | ✅ 9/9 checks (`npm test`) |
 | Demo video | ✅ `demo.mp4` in this repo |
-| **BSC testnet deployment** | ⏳ **Not deployed yet** — one signing step by Isaac with his own testnet wallet + free faucet tBNB. Exact commands in [`DEPLOY.md`](DEPLOY.md). No contract address or tx hash is claimed until then. |
+| **BSC testnet deployment** | ✅ **LIVE** — contract [`0xb27D4f67D085Dd9633809656A4Ff76A52A5407Fe`](https://testnet.bscscan.com/address/0xb27D4f67D085Dd9633809656A4Ff76A52A5407Fe), deploy tx [`0x5bfc00c587b9949f0c0c892dd0150046b5b6980295d32933558110a12ab99e60`](https://testnet.bscscan.com/tx/0x5bfc00c587b9949f0c0c892dd0150046b5b6980295d32933558110a12ab99e60), block 150318080, auditor = deployer `0x0629F4076E00449AF927cA4Dd8A7DB3039c11db7`, verified on-chain 24 Dec 2026. |
 
 ## Run it yourself
 
