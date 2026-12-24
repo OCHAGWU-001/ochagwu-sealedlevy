@@ -1,0 +1,16 @@
+{
+  "name": "ochagwu-sealedlevy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SealedLevy — confidential compound levies & payroll with Zama FHE on BNB Smart Chain testnet. Built by Isaac Ochagwu Ijachi.",
+  "scripts": {
+    "test": "node tests/test.js",
+    "start": "python3 -m http.server 8080"
+  },
+  "dependencies": {
+    "@fhevm/forge": "^0.14.1",
+    "@fhevm/solidity": "^0.14.9",
+    "encrypted-types": "^0.0.4",
+    "forge-std": "git+https://github.com/foundry-rs/forge-std.git#v1.11.0"
+  }
+}
